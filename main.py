@@ -1,4 +1,4 @@
-"""Luxury Vanilla Coffee Room Scent Recipe (make.fun entry)."""
+"""Luxury Vanilla Coffee Room Scent Recipe (make.fun entry, final)."""
 
 import os
 
